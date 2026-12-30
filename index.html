@@ -351,7 +351,7 @@ q('#form').addEventListener('input',function(e){yaz();if(e.target.classList.cont
 function yolla(e){yaz();var k=[fa,ft,fm].filter(function(x){return!bak(x)});if(k.length){e.preventDefault();k[0].focus()}}
 q('#gonder').addEventListener('click',yolla);q('#gmail').addEventListener('click',yolla);q('#form').addEventListener('submit',function(e){e.preventDefault();q('#gonder').click()});yaz();
 // Sayfa altı: telefonda açılır kapanır, geniş ekranda açık
-var ak=qa('.alt details'),dar=matchMedia('(max-width:900px)');function akor(){ak.forEach(function(x){x.open=!dar.matches||x.id==='fi';x.firstElementChild.tabIndex=dar.matches?0:-1})}akor();dar.addEventListener('change',akor);
+var ak=qa('.alt details'),dar=matchMedia('(max-width:900px)');function akor(){ak.forEach(function(x){x.open=!dar.matches;x.firstElementChild.tabIndex=dar.matches?0:-1})}akor();dar.addEventListener('change',akor);
 ak.forEach(function(x){x.firstElementChild.addEventListener('click',function(e){if(!dar.matches)return e.preventDefault();ak.forEach(function(y){if(y!==x)y.open=false})})});
 })();
 </script>
